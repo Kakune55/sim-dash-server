@@ -1,0 +1,8 @@
+.gocache/
+.gomodcache/
+bin/
+schemas/
+var/
+*.exe
+sim-dash-state.json
+*.log

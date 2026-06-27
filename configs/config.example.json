@@ -1,0 +1,12 @@
+{
+  "serial_port": "",
+  "baud_rate": 115200,
+  "state_file": "C:\\Users\\Xiao_\\AppData\\Roaming\\sim-dash-server\\state.json",
+  "rate_limit_id": "codex",
+  "app_server_timeout_seconds": 4,
+  "log_file": "",
+  "state_max_age_seconds": 300,
+  "display_brightness": 16,
+  "meter_smooth_ms": 450,
+  "device_sleep_timeout_seconds": 180
+}
